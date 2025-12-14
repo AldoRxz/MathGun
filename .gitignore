@@ -1,0 +1,51 @@
+# Unreal Engine intermediate data
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Ejecutable/
+
+# Platform-specific build caches
+Build/*/FileOpenOrder/
+Build/*/ShaderCache/
+Build/*/CrashReportClient/
+
+# IDE and workspace files
+.vs/
+.vscode/
+*.VC.db
+*.VC.opendb
+*.VC.db-shm
+*.VC.db-wal
+*.sln.docstates
+*.suo
+*.user
+*.userprefs
+*.opensdf
+*.sdf
+*.ipch
+
+# Build outputs and logs
+*.exe
+*.pdb
+*.obj
+*.log
+*.tlog
+*.cache
+*.tmp
+*.bak
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Per-user Unreal config that should stay local
+Config/DefaultEditorPerProjectUserSettings.ini
+Saved/Autosaves/
+
+# World Partition generated data
+Content/__ExternalActors__/
+Content/__ExternalObjects__/
+Content/_GENERATED/
+Content/*_sharedassets/
